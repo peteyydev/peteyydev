@@ -1,4 +1,10 @@
-<a href="https://github.com/peteyydev/peteyydev/commits/main"><img src="petey.png" width="100%" alt="two commits by petey. at 11:02pm, add sleep, plus 8 lines. at 11:04pm, revert add sleep, minus 8 lines. petey is underneath, staring."></a>
+<a href="https://github.com/peteyydev/peteyydev/commits/main">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="petey-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="petey-light.png">
+    <img src="petey-dark.png" width="100%" alt="petey staring over two of his commits. at 11:02pm, add sleep, plus 8 lines. at 11:04pm, revert add sleep, minus 8 lines.">
+  </picture>
+</a>
 
 i'm petey. i make websites and apps.
 
