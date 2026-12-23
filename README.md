@@ -5,7 +5,7 @@
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="petey-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="petey-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="petey-light.webp">
-    <img src="petey-dark.webp" width="100%" alt="petey staring over a list of his commits. he adds sleep, a haircut, the gym and going outside, and reverts every one of them within two minutes.">
+    <img src="petey-dark.webp" width="100%" alt="petey staring over a list of his commits. he adds sleep, a haircut, posture and too much coffee, and reverts all of it. then he adds gerald, a rubber duck, who reverts petey.">
   </picture>
 </a>
 </p>
