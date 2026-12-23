@@ -1,9 +1,11 @@
 <p>
 <a href="https://github.com/peteyydev/peteyydev/commits/main">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="petey-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="petey-light.png">
-    <img src="petey-dark.png" width="100%" alt="petey staring over two of his commits. at 11:02pm, add sleep, plus 8 lines. at 11:04pm, revert add sleep, minus 8 lines.">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="petey-dark.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="petey-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="petey-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="petey-light.webp">
+    <img src="petey-dark.webp" width="100%" alt="petey staring over a list of his commits. he adds sleep, a haircut, the gym and going outside, and reverts every one of them within two minutes.">
   </picture>
 </a>
 </p>
